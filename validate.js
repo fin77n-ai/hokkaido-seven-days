@@ -160,10 +160,10 @@ dayIds.forEach((did, idx) => {
 
   // 末日 (D7 12/31) 机场缓冲链校验 (NH78 19:30 起飞)
   if (did === 'd7') {
-    if (!dayHtml.includes('13:15') && !dayHtml.includes('新千岁机场')) {
+    if (!dayHtml.includes('14:00') && !dayHtml.includes('新千岁机场')) {
       warn('[末日缓冲链] D7 未检测到提前抵达新千岁机场节点');
     } else {
-      ok('[末日缓冲链] D7 13:15 抵达新千岁国内线 2F（距 19:30 NH78 起飞预留充足扫货+托运缓冲）');
+      ok('[末日缓冲链] D7 14:00 抵达新千岁国内线 2F（距 19:30 NH78 起飞预留 >5h 充足缓冲）');
     }
   }
 
