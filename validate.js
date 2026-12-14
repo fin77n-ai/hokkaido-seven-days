@@ -167,15 +167,15 @@ dayIds.forEach((did, idx) => {
     }
   }
 
-  // D5 (12/29 小樽) 16:03 冬季日落窗口校验
-  if (did === 'd5') {
+  // D6 (12/30 小樽) 16:03 冬季日落窗口校验
+  if (did === 'd6') {
     const tenguMatch = dayHtml.match(/<span class="n-time">(\d{1,2}:\d{2})<\/span><span class="n-name">[^<]*天狗山/);
     if (tenguMatch) {
       const tenguMin = toMinutes(tenguMatch[1]);
       if (tenguMin > 15 * 60 + 35) {
-        err(`[日落窗口] D5 天狗山登顶时间(${tenguMatch[1]})晚于 15:35，将错过 16:03 日落前的白昼雪景`);
+        err(`[日落窗口] D6 天狗山登顶时间(${tenguMatch[1]})晚于 15:35，将错过 16:03 日落前的白昼雪景`);
       } else {
-        ok(`[日落窗口] D5 ${tenguMatch[1]} 登顶天狗山，精准卡在 16:03 日落前拍齐白昼与蓝调`);
+        ok(`[日落窗口] D6 ${tenguMatch[1]} 登顶天狗山，精准卡在 16:03 日落前拍齐白昼与蓝调`);
       }
     }
   }
@@ -222,7 +222,7 @@ for (const tid of new Set(openTargets)) {
     err(`[交互弹窗] data-open="${tid}" 指向了不存在的 DOM ID`);
   }
 }
-const modalIds = ['mm-daruma', 'mm-soupcurry', 'mm-kani', 'mm-hanamaru', 'mm-otaru'];
+const modalIds = ['mm-daruma', 'mm-soupcurry', 'mm-hanamaru', 'mm-otaru'];
 for (const mid of modalIds) {
   const mBlock = html.match(new RegExp(`id="${mid}"[\\s\\S]*?<\\/ul>`));
   if (!mBlock) {
