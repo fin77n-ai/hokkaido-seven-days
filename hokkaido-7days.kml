@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>北海道七日冬旅攻略 (2026.12.25–12.31)</name>
+    <description>洞爷湖万世阁 2 晚 → SAPPORO STREAM HOTEL 4 晚 · 不滑雪 · 不泡温泉 · D1–D7 彩色动线</description>
+    <Style id="style-d1">
+      <IconStyle><Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href></Icon></IconStyle>
+      <LineStyle><color>ff2e53c0</color><width>4</width></LineStyle>
+    </Style>
+    <Style id="style-d2">
+      <IconStyle><Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon></IconStyle>
+      <LineStyle><color>ff865a28</color><width>4</width></LineStyle>
+    </Style>
+    <Style id="style-d3">
+      <IconStyle><Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon></IconStyle>
+      <LineStyle><color>ff57773c</color><width>4</width></LineStyle>
+    </Style>
+    <Style id="style-d4">
+      <IconStyle><Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-circle.png</href></Icon></IconStyle>
+      <LineStyle><color>ffb55c8a</color><width>4</width></LineStyle>
+    </Style>
+    <Style id="style-d5">
+      <IconStyle><Icon><href>http://maps.google.com/mapfiles/kml/paddle/ltblu-circle.png</href></Icon></IconStyle>
+      <LineStyle><color>ff938c2e</color><width>4</width></LineStyle>
+    </Style>
+    <Style id="style-d6">
+      <IconStyle><Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon></IconStyle>
+      <LineStyle><color>ff1b8ac9</color><width>4</width></LineStyle>
+    </Style>
+    <Style id="style-d7">
+      <IconStyle><Icon><href>http://maps.google.com/mapfiles/kml/paddle/pink-circle.png</href></Icon></IconStyle>
+      <LineStyle><color>ff6b3ab2</color><width>4</width></LineStyle>
+    </Style>
+    <Folder>
+      <name>D1 · 12/25 五 · 圣诞夜抵达洞爷湖</name>
+      <Placemark>
+        <name>D1-1 新千岁机场 国内线</name>
+        <description>日文检索：新千歳空港国内線ターミナル | 坐标：42.788, 141.681</description>
+        <styleUrl>#style-d1</styleUrl>
+        <Point><coordinates>141.681,42.788,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D1-2 洞爷湖万世阁</name>
+        <description>日文检索：洞爺湖万世閣ホテルレイクサイドテラス | 坐标：42.565819, 140.824675</description>
+        <styleUrl>#style-d1</styleUrl>
+        <Point><coordinates>140.824675,42.565819,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D1-3 洞爷湖星光隧道</name>
+        <description>日文检索：洞爺湖イルミネーショントンネル | 坐标：42.565285, 140.824058</description>
+        <styleUrl>#style-d1</styleUrl>
+        <Point><coordinates>140.824058,42.565285,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D1 行进路线</name>
+        <styleUrl>#style-d1</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>141.681,42.788,0 140.824675,42.565819,0 140.824058,42.565285,0</coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>D2 · 12/26 六 · 有珠山缆车 × 洞爷湖游览船</name>
+      <Placemark>
+        <name>D2-1 洞爷湖万世阁</name>
+        <description>日文检索：洞爺湖万世閣ホテルレイクサイドテラス | 坐标：42.565819, 140.824675</description>
+        <styleUrl>#style-d2</styleUrl>
+        <Point><coordinates>140.824675,42.565819,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D2-2 有珠山缆车</name>
+        <description>日文检索：有珠山ロープウェイ | 坐标：42.538972, 140.86025</description>
+        <styleUrl>#style-d2</styleUrl>
+        <Point><coordinates>140.86025,42.538972,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D2-3 仙堂庵 荞麦</name>
+        <description>日文检索：そば処仙堂庵 洞爺湖 | 坐标：42.56569, 140.8209</description>
+        <styleUrl>#style-d2</styleUrl>
+        <Point><coordinates>140.8209,42.56569,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D2-4 洞爷湖游览船</name>
+        <description>日文检索：洞爺湖汽船 | 坐标：42.5665, 140.8227</description>
+        <styleUrl>#style-d2</styleUrl>
+        <Point><coordinates>140.8227,42.5665,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D2-5 筒仓展望台</name>
+        <description>日文检索：サイロ展望台 | 坐标：42.626188, 140.799441</description>
+        <styleUrl>#style-d2</styleUrl>
+        <Point><coordinates>140.799441,42.626188,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D2 行进路线</name>
+        <styleUrl>#style-d2</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>140.824675,42.565819,0 140.86025,42.538972,0 140.8209,42.56569,0 140.8227,42.5665,0 140.799441,42.626188,0</coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>D3 · 12/27 日 · 班车回札幌 × GARAKU × 根室花丸</name>
+      <Placemark>
+        <name>D3-1 洞爷湖万世阁</name>
+        <description>日文检索：洞爺湖万世閣ホテルレイクサイドテラス | 坐标：42.565819, 140.824675</description>
+        <styleUrl>#style-d3</styleUrl>
+        <Point><coordinates>140.824675,42.565819,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D3-2 GARAKU sitatte 汤咖喱</name>
+        <description>日文检索：スープカレーGARAKU sitatte sapporo店 | 坐标：43.0637, 141.3526</description>
+        <styleUrl>#style-d3</styleUrl>
+        <Point><coordinates>141.3526,43.0637,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D3-3 SAPPORO STREAM HOTEL</name>
+        <description>日文检索：SAPPORO STREAM HOTEL | 坐标：43.055177, 141.35224</description>
+        <styleUrl>#style-d3</styleUrl>
+        <Point><coordinates>141.35224,43.055177,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D3-4 根室花丸 回转寿司</name>
+        <description>日文检索：回転寿司 根室花まる ココノススキノ店 | 坐标：43.0553, 141.3537</description>
+        <styleUrl>#style-d3</styleUrl>
+        <Point><coordinates>141.3537,43.0553,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D3 行进路线</name>
+        <styleUrl>#style-d3</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>140.824675,42.565819,0 141.3526,43.0637,0 141.35224,43.055177,0 141.3537,43.0553,0</coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>D4 · 12/28 一 · 北大雪景 × 户外羽绒 × 女友购物</name>
+      <Placemark>
+        <name>D4-1 SAPPORO STREAM HOTEL</name>
+        <description>日文检索：SAPPORO STREAM HOTEL | 坐标：43.055177, 141.35224</description>
+        <styleUrl>#style-d4</styleUrl>
+        <Point><coordinates>141.35224,43.055177,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D4-2 北海道大学</name>
+        <description>日文检索：北海道大学 ポプラ並木 | 坐标：43.0795, 141.3373</description>
+        <styleUrl>#style-d4</styleUrl>
+        <Point><coordinates>141.3373,43.0795,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D4-3 六花亭 札幌本店</name>
+        <description>日文检索：六花亭 札幌本店 | 坐标：43.066023, 141.346554</description>
+        <styleUrl>#style-d4</styleUrl>
+        <Point><coordinates>141.346554,43.066023,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D4-4 NANGA · Sapporo Factory</name>
+        <description>日文检索：NANGA SHOP SAPPORO サッポロファクトリー | 坐标：43.0646, 141.3627</description>
+        <styleUrl>#style-d4</styleUrl>
+        <Point><coordinates>141.3627,43.0646,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D4-5 大丸札幌</name>
+        <description>日文检索：大丸札幌店 | 坐标：43.068, 141.3492</description>
+        <styleUrl>#style-d4</styleUrl>
+        <Point><coordinates>141.3492,43.068,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D4-6 札幌 PARCO</name>
+        <description>日文检索：札幌PARCO | 坐标：43.058728, 141.353158</description>
+        <styleUrl>#style-d4</styleUrl>
+        <Point><coordinates>141.353158,43.058728,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D4-7 达摩 7.4 店</name>
+        <description>日文检索：成吉思汗だるま 7.4店 | 坐标：43.0515, 141.353</description>
+        <styleUrl>#style-d4</styleUrl>
+        <Point><coordinates>141.353,43.0515,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D4 行进路线</name>
+        <styleUrl>#style-d4</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>141.35224,43.055177,0 141.3373,43.0795,0 141.346554,43.066023,0 141.3627,43.0646,0 141.3492,43.068,0 141.353158,43.058728,0 141.353,43.0515,0</coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>D5 · 12/29 二 · 美瑛雪原 × 白金青池点灯 × SHO-RIN</name>
+      <Placemark>
+        <name>D5-1 SAPPORO STREAM HOTEL</name>
+        <description>日文检索：SAPPORO STREAM HOTEL | 坐标：43.055177, 141.35224</description>
+        <styleUrl>#style-d5</styleUrl>
+        <Point><coordinates>141.35224,43.055177,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D5-2 四季彩之丘</name>
+        <description>日文检索：四季彩の丘 | 坐标：43.529212, 142.464356</description>
+        <styleUrl>#style-d5</styleUrl>
+        <Point><coordinates>142.464356,43.529212,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D5-3 白金青池</name>
+        <description>日文检索：白金青い池 | 坐标：43.493064, 142.612482</description>
+        <styleUrl>#style-d5</styleUrl>
+        <Point><coordinates>142.612482,43.493064,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D5-4 白须瀑布</name>
+        <description>日文检索：白ひげの滝 | 坐标：43.474684, 142.639094</description>
+        <styleUrl>#style-d5</styleUrl>
+        <Point><coordinates>142.639094,43.474684,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D5-5 Ningle Terrace 森林露台</name>
+        <description>日文检索：ニングルテラス | 坐标：43.323216, 142.356227</description>
+        <styleUrl>#style-d5</styleUrl>
+        <Point><coordinates>142.356227,43.323216,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D5-6 SHO-RIN 汤咖喱 薄野本店</name>
+        <description>日文检索：SHO-RIN すすきの本店 | 坐标：43.0542, 141.3547</description>
+        <styleUrl>#style-d5</styleUrl>
+        <Point><coordinates>141.3547,43.0542,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D5 行进路线</name>
+        <styleUrl>#style-d5</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>141.35224,43.055177,0 142.464356,43.529212,0 142.612482,43.493064,0 142.639094,43.474684,0 142.356227,43.323216,0 141.3547,43.0542,0</coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>D6 · 12/30 三 · 《情书》朝里站 × 小樽蓝调 × 禅 寿喜烧</name>
+      <Placemark>
+        <name>D6-1 SAPPORO STREAM HOTEL</name>
+        <description>日文检索：SAPPORO STREAM HOTEL | 坐标：43.055177, 141.35224</description>
+        <styleUrl>#style-d6</styleUrl>
+        <Point><coordinates>141.35224,43.055177,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D6-2 朝里站</name>
+        <description>日文检索：朝里駅 | 坐标：43.176908, 141.063689</description>
+        <styleUrl>#style-d6</styleUrl>
+        <Point><coordinates>141.063689,43.176908,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D6-3 小樽音乐盒堂</name>
+        <description>日文检索：小樽オルゴール堂 本館 | 坐标：43.190579, 141.007792</description>
+        <styleUrl>#style-d6</styleUrl>
+        <Point><coordinates>141.007792,43.190579,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D6-4 三角市场 泷波食堂</name>
+        <description>日文检索：小樽三角市場 滝波食堂 | 坐标：43.1975, 140.9945</description>
+        <styleUrl>#style-d6</styleUrl>
+        <Point><coordinates>140.9945,43.1975,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D6-5 船见坂</name>
+        <description>日文检索：船見坂 小樽 | 坐标：43.198825, 140.993147</description>
+        <styleUrl>#style-d6</styleUrl>
+        <Point><coordinates>140.993147,43.198825,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D6-6 天狗山缆车</name>
+        <description>日文检索：小樽天狗山ロープウェイ | 坐标：43.177937, 140.975161</description>
+        <styleUrl>#style-d6</styleUrl>
+        <Point><coordinates>140.975161,43.177937,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D6-7 小樽运河</name>
+        <description>日文检索：小樽運河 浅草橋街園 | 坐标：43.19784, 141.00328</description>
+        <styleUrl>#style-d6</styleUrl>
+        <Point><coordinates>141.00328,43.19784,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D6-8 SAPPORO STREAM HOTEL</name>
+        <description>日文检索：SAPPORO STREAM HOTEL | 坐标：43.055177, 141.35224</description>
+        <styleUrl>#style-d6</styleUrl>
+        <Point><coordinates>141.35224,43.055177,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D6-9 牛しゃぶ・すき焼 禅 (ZEN)</name>
+        <description>日文检索：牛しゃぶ・すき焼専門店 禅 札幌 | 坐标：43.058176, 141.356412</description>
+        <styleUrl>#style-d6</styleUrl>
+        <Point><coordinates>141.356412,43.058176,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D6 行进路线</name>
+        <styleUrl>#style-d6</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>141.35224,43.055177,0 141.063689,43.176908,0 141.007792,43.190579,0 140.9945,43.1975,0 140.993147,43.198825,0 140.975161,43.177937,0 141.00328,43.19784,0 141.35224,43.055177,0 141.356412,43.058176,0</coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>D7 · 12/31 四 · 北海道神宫 × 机场扫货 × 空中跨年</name>
+      <Placemark>
+        <name>D7-1 SAPPORO STREAM HOTEL</name>
+        <description>日文检索：SAPPORO STREAM HOTEL | 坐标：43.055177, 141.35224</description>
+        <styleUrl>#style-d7</styleUrl>
+        <Point><coordinates>141.35224,43.055177,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D7-2 北海道神宫</name>
+        <description>日文检索：北海道神宮 | 坐标：43.0543, 141.3075</description>
+        <styleUrl>#style-d7</styleUrl>
+        <Point><coordinates>141.3075,43.0543,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D7-3 JR 札幌站</name>
+        <description>日文检索：JR札幌駅 | 坐标：43.0687, 141.3508</description>
+        <styleUrl>#style-d7</styleUrl>
+        <Point><coordinates>141.3508,43.0687,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D7-4 新千岁机场 国内线</name>
+        <description>日文检索：新千歳空港国内線ターミナル | 坐标：42.788, 141.681</description>
+        <styleUrl>#style-d7</styleUrl>
+        <Point><coordinates>141.681,42.788,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D7 行进路线</name>
+        <styleUrl>#style-d7</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>141.35224,43.055177,0 141.3075,43.0543,0 141.3508,43.0687,0 141.681,42.788,0</coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>
